@@ -3,7 +3,7 @@ name: Golang Docker Build
 on: [push]
 
 env:
-  CONTAINER_REPOSITORY: quay.io/${QUAY_USERNAME} # PUT YOUR OWN USERNAME HERE
+  CONTAINER_REPOSITORY: quay.io/wardgr+nej # PUT YOUR OWN USERNAME HERE
   CONTAINER_IMAGE: alm-workshop
 
 jobs:
@@ -17,8 +17,8 @@ jobs:
         uses: docker/login-action@v4
         with:
           registry: quay.io
-          username: ${QUAY_USERNAME}
-          password: ${QUAY_PWD}
+          username: wardgr
+          password: dumren-2fyjzi-tyrmoJ
 
       - name: Extract metadata (tags, labels) for Docker
         uses: docker/metadata-action@v6
