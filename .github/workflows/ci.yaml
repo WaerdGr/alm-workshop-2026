@@ -17,8 +17,8 @@ jobs:
         uses: docker/login-action@v4
         with:
           registry: quay.io
-          username: wardgr
-          password: dumren-2fyjzi-tyrmoJ
+          username: wardgr+nej
+          password: GMWIB98JNPXWTOW5HA3WPFG3GQHZETE86D6EPUQZ5A32FLAW0TZFJCQEF1GNRVJ6
 
       - name: Extract metadata (tags, labels) for Docker
         uses: docker/metadata-action@v6
